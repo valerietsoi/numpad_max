@@ -20,7 +20,7 @@ Integrated rp2040 because %maxmem
 
 | | |
 | --- | --- |
-| <img src="images/IMG_0317.png" alt="drawing" width="400"/> | |
-| <img src="images/IMG_0302.png" alt="drawing" width="400"/> | <img src="images/IMG_0306.png" alt="drawing" width="400"/>|
-| <img src="images/IMG_0308.png" alt="drawing" width="400"/> | <img src="images/IMG_0310.png" alt="drawing" width="400"/>|
-| <img src="images/IMG_0314.png" alt="drawing" width="400"/> | <img src="images/IMG_0319.png" alt="drawing" width="400"/>|
+| <img src="images/IMG_0302.png" alt="drawing" width="400"/> | <img src="images/IMG_0306.png" alt="drawing" width="400"/> |
+| <img src="images/IMG_0308.png" alt="drawing" width="400"/> | <img src="images/IMG_0310.png" alt="drawing" width="400"/> |
+| <img src="images/IMG_0314.png" alt="drawing" width="400"/> | <img src="images/IMG_0317.png" alt="drawing" width="400"/> |
+| <img src="images/IMG_0319.png" alt="drawing" width="400"/> | |
